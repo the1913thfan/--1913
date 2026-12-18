@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>האוהד ה-1913</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #0b0e0c;
+      color: #e6eae7;
+      font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      padding: 44px 16px;
+      -webkit-user-select: none;
+      user-select: none;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 440px;
+    }
+    .bar {
+      width: 44px;
+      height: 3px;
+      background: #1f6f43;
+      margin: 0 auto 14px;
+      border-radius: 2px;
+    }
+    h1 {
+      margin: 0 0 28px;
+      text-align: center;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+    }
+    .list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-decoration: none;
+      color: #e6eae7;
+      background: #111814;
+      border: 1px solid #1e2d24;
+      border-radius: 12px;
+      padding: 16px 18px;
+      font-size: 16px;
+      font-weight: 600;
+      touch-action: manipulation;
+    }
+    a.main {
+      border-right: 4px solid #228b52;
+      background: #122118;
+    }
+    a:active {
+      transform: scale(0.99);
+    }
+    .arrow {
+      color: #8ea196;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="bar"></div>
+    <h1>האוהד ה-1913</h1>
+    <div class="list">
+      <a class="main" href="https://whatsapp.com/channel/0029Vb9Pss1JuyA9ushjbo2X" target="_blank" rel="noopener noreferrer">
+        <span>ערוץ עדכונים רשמי | האוהד ה-1913</span>
+        <span class="arrow">←</span>
+      </a>
+      <a href="https://chat.whatsapp.com/EaDJQPUNg1dBcx3EO6G95y" target="_blank" rel="noopener noreferrer">
+        <span>קבוצת כרטיסים | האוהד ה-1913</span>
+        <span class="arrow">←</span>
+      </a>
+      <a href="https://chat.whatsapp.com/DIs8rtCrtY43vFlp81PY1y" target="_blank" rel="noopener noreferrer">
+        <span>קבוצת דיבורים | האוהד ה-1913</span>
+        <span class="arrow">←</span>
+      </a>
+      <a href="https://chat.whatsapp.com/BBDbkZxlLyAI2PhKdvivIn" target="_blank" rel="noopener noreferrer">
+        <span>קבוצת מרצ׳נדייז | האוהד ה-1913</span>
+        <span class="arrow">←</span>
+      </a>
+      <a href="https://www.instagram.com/the_1913th_fan/" target="_blank" rel="noopener noreferrer">
+        <span>אינסטגרם | האוהד ה-1913</span>
+        <span class="arrow">←</span>
+      </a>
+      <a href="https://www.tiktok.com/@maccabihaifa1913fans" target="_blank" rel="noopener noreferrer">
+        <span>טיקטוק | האוהד ה-1913</span>
+        <span class="arrow">←</span>
+      </a>
+    </div>
+  </main>
+</body>
+</html>
